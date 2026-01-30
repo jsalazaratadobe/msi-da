@@ -4,6 +4,7 @@
   min-height: 300px;
   color: #fff;
   overflow: hidden;
+  background: rgb(0 0 0 / 50%);
 }
 
 .hero h1 {
